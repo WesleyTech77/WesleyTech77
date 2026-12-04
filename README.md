@@ -101,8 +101,6 @@
 
 # 📬 💬 Contact Me
 
-<br>
-
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=gmail,linkedin&theme=light" />
@@ -117,8 +115,6 @@
 <p align="center">
     <img src="img/yugi.gif"  width="220px" alt=":)">
 </p>
-
-<br><br>
 
 <p align="center">
     <img src="img/neon-waves.svg" alt=":)">
