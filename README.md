@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="img/head-banner.svg" alt="Welcome!!">
+    <img src="img/head-bannerV.svg" alt="Welcome!!">
 </p>
 
 <br>
@@ -117,5 +117,5 @@
 </p>
 
 <p align="center">
-    <img src="img/neon-waves.svg" alt=":)">
+    <img src="img/neon-wavesV.svg" alt=":)">
 </p>
