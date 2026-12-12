@@ -38,9 +38,9 @@
 
 # 💻⚙️ Stack Skills
 
-<p align="center">
-    <strong><span style="font-size: 40px;">Front-End</span></strong>
-</p>
+<h3 align="center">
+    <strong>Front-End</strong>
+</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -53,9 +53,9 @@
 
 ---
 
-<p align="center">
-    <strong><span style="font-size: 40px;">Back-End</span></strong>
-</p>
+<h3 align="center">
+    <strong>Back-End</strong>
+</h3>
 
 
 <p align="center">
@@ -69,9 +69,9 @@
 
 ---
 
-<p align="center">
-    <strong><span style="font-size: 40px;">Ferramentas</span></strong>
-</p>
+<h3 align="center">
+    <strong>Ferramentas</strong>
+</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -84,9 +84,9 @@
 
 ---
 
-<p align="center">
-    <strong><span style="font-size: 40px;">Atualmente Estudando</span></strong>
-</p>
+<h3 align="center">
+    <strong>Atualmente Estudando</strong>
+</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
