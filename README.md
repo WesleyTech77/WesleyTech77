@@ -39,7 +39,7 @@
 # 💻⚙️ Stack Skills
 
 <p align="center">
-    <strong><span style="font-size: 20px;">Front-End</span></strong>
+    <strong><span style="font-size: 40px;">Front-End</span></strong>
 </p>
 
 <p align="center">
@@ -54,7 +54,7 @@
 ---
 
 <p align="center">
-    <strong><span style="font-size: 20px;">Back-End</span></strong>
+    <strong><span style="font-size: 40px;">Back-End</span></strong>
 </p>
 
 
@@ -70,7 +70,7 @@
 ---
 
 <p align="center">
-    <strong><span style="font-size: 20px;">Ferramentas</span></strong>
+    <strong><span style="font-size: 40px;">Ferramentas</span></strong>
 </p>
 
 <p align="center">
@@ -85,7 +85,7 @@
 ---
 
 <p align="center">
-    <strong><span style="font-size: 20px;">Atualmente Estudando</span></strong>
+    <strong><span style="font-size: 40px;">Atualmente Estudando</span></strong>
 </p>
 
 <p align="center">
