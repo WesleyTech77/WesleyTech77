@@ -89,11 +89,11 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react" />
+    <img src="https://skillicons.dev/icons?i=ts,react,angular,vue" />
   </a>
 </p>
 
-<p align="center">Atualmente, estou dedicando meu tempo a novos aprendizados, aprimorando minhas habilidades e explorando novos conhecimentos para evoluir constantemente como desenvolvedor
+<p align="center">Atualmente estou dedicando meu tempo a novos aprendizados, aprimorando minhas habilidades e explorando novos conhecimentos para evoluir constantemente como desenvolvedor
 </p>
 
 <br>
